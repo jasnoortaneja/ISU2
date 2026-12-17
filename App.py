@@ -12,7 +12,7 @@ st.html(
     """
     <style>
         .stMainBlockContainer {
-            padding-top: 1rem;
+            padding-top: 2rem;
         }
     </style>
     """
