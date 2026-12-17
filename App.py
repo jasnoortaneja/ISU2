@@ -98,6 +98,7 @@ a2.metric("Median Age", f"{df['age'].median():.1f} yrs")
 
 st.write(f"**Mode Salary:** {format_mode(df['salary'], prefix='CA$')}")
 st.write(f"**Mode Age:** {format_mode(df['age'], suffix=' yrs')}")
+st.divider()
 st.subheader("Graphs")
 st.divider()
 
