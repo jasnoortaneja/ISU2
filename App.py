@@ -14,12 +14,12 @@ st.html(
         .stMainBlockContainer {
             padding-top: 2rem;
         }
-    </style>
-    """
-    [data-testid="stHeadingWithActionElements"] h3 {
-            padding-bottom: 0rem;
-            margin-bottom: -0.5rem;
+hr {
+            margin-top: 0.5rem !important;
+            margin-bottom: 0.5rem !important;
         }
+        </style>
+    """    
 )
 
 DEFAULT_FILE = "sample_canada_employee_dashboard_data-v2.xlsx"
