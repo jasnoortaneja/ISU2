@@ -6,7 +6,7 @@ import streamlit as st
 
 st.set_page_config(
     page_title="Merivale High School",
-    layout="wide",
+
 )
 
 DEFAULT_FILE = "sample_canada_employee_dashboard_data-v2.xlsx"
@@ -89,7 +89,7 @@ a2.metric("Median Age", f"{df['age'].median():.1f} yrs")
 
 st.write(f"**Mode Salary:** {format_mode(df['salary'], prefix='CA$')}")
 st.write(f"**Mode Age:** {format_mode(df['age'], suffix=' yrs')}")
-st.subheader("See below for graphs")
+st.subheader("Graphs")
 st.divider()
 
 # Row 1: Box Plot + Scatter Plot
