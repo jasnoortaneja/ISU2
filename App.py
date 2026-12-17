@@ -5,7 +5,7 @@ import plotly.express as px
 import streamlit as st
 
 st.set_page_config(
-    page_title="Merivale High School - IB, Grade 9, ISU2",
+    page_title="Merivale High School",
     page_icon="🍁",
     layout="wide",
 )
@@ -51,7 +51,7 @@ def detect_outliers_iqr(df: pd.DataFrame) -> pd.DataFrame:
     return pd.concat(flagged, ignore_index=True) if flagged else pd.DataFrame()
 
 
-st.title("🍁 Merivale High School - IB, Grade 9, ISU2: Jasnoor Taneja")
+st.title("Grade 9, ISU2: Jasnoor Taneja")
 
 with st.sidebar:
     st.header("Upload Data")
