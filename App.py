@@ -97,7 +97,7 @@ st.divider()
 col1, col2 = st.columns(2)
 
 with col1:
-    st.subheader("1. Salary Distribution & Outliers by City")
+    st.subheader("1. Salary Distribution & Outliers by City (Box and Whisker Plots)")
     fig_box = px.box(
         df,
         x="city",
@@ -111,7 +111,7 @@ with col1:
     st.plotly_chart(fig_box, width="stretch")
 
 with col2:
-    st.subheader("2. Age vs. Salary Trajectory by Gender")
+    st.subheader("2. Age vs. Salary by Gender (Scatter plot with line of best fit)")
     fig_scatter = px.scatter(
         df,
         x="age",
@@ -128,7 +128,7 @@ with col2:
 col3, col4 = st.columns(2)
 
 with col3:
-    st.subheader("3. Headcount & Gender Split by City")
+    st.subheader("3. Gender Split by City (Bar Graph)")
     headcount_df = df.groupby(["city", "gender"]).size().reset_index(name="headcount")
     fig_bar = px.bar(
         headcount_df,
@@ -157,7 +157,7 @@ with col4:
 # Detected Outliers Table
 st.divider()
 outliers_df = detect_outliers_iqr(df)
-st.subheader(f"Detected Outliers ({len(outliers_df)})")
+st.subheader(f"Outliers ({len(outliers_df)})")
 
 if outliers_df.empty:
     st.info("No city-level salary outliers detected.")
