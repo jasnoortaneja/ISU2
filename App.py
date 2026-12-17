@@ -84,7 +84,7 @@ k1, k2 = st.columns(2)
 k1.metric("Mean Salary", f"CA${df['salary'].mean():,.0f}")
 k2.metric("Median Salary", f"CA${df['salary'].median():,.0f}")
 
-a1, a2, a3 = st.columns(3)
+a1, a2 = st.columns(2)
 a1.metric("Mean Age", f"{df['age'].mean():.1f} yrs")
 a2.metric("Median Age", f"{df['age'].median():.1f} yrs")
 
