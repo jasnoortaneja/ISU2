@@ -78,10 +78,11 @@ with st.sidebar:
 # Key Data Section
 st.subheader("Key data")
 
-k1, k2, k3 = st.columns(3)
-k1.metric("Total records", f"{len(df):,}")
-k2.metric("Mean Salary", f"CA${df['salary'].mean():,.0f}")
-k3.metric("Median Salary", f"CA${df['salary'].median():,.0f}")
+st.metric("Total records", f"{len(df):,}")
+
+k1, k2 = st.columns(2)
+k1.metric("Mean Salary", f"CA${df['salary'].mean():,.0f}")
+k2.metric("Median Salary", f"CA${df['salary'].median():,.0f}")
 
 a1, a2, a3 = st.columns(3)
 a1.metric("Mean Age", f"{df['age'].mean():.1f} yrs")
