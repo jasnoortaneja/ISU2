@@ -16,6 +16,10 @@ st.html(
         }
     </style>
     """
+    [data-testid="stHeadingWithActionElements"] h3 {
+            padding-bottom: 0rem;
+            margin-bottom: -0.5rem;
+        }
 )
 
 DEFAULT_FILE = "sample_canada_employee_dashboard_data-v2.xlsx"
