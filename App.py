@@ -6,7 +6,6 @@ import streamlit as st
 
 st.set_page_config(
     page_title="Merivale High School",
-    page_icon="🍁",
     layout="wide",
 )
 
@@ -51,7 +50,7 @@ def detect_outliers_iqr(df: pd.DataFrame) -> pd.DataFrame:
     return pd.concat(flagged, ignore_index=True) if flagged else pd.DataFrame()
 
 
-st.title("Grade 9, ISU2: Jasnoor Taneja")
+st.title("Grade 9, ISU Part B: Jasnoor Taneja")
 
 with st.sidebar:
     st.header("Upload Data")
@@ -90,7 +89,7 @@ a2.metric("Median Age", f"{df['age'].median():.1f} yrs")
 
 st.write(f"**Mode Salary:** {format_mode(df['salary'], prefix='CA$')}")
 st.write(f"**Mode Age:** {format_mode(df['age'], suffix=' yrs')}")
-
+st.subheader("See below for graphs")
 st.divider()
 
 # Row 1: Box Plot + Scatter Plot
