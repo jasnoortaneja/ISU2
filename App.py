@@ -6,7 +6,16 @@ import streamlit as st
 
 st.set_page_config(
     page_title="Merivale High School",
-
+        layout="wide",
+)
+st.html(
+    """
+    <style>
+        .stMainBlockContainer {
+            padding-top: 1rem;
+        }
+    </style>
+    """
 )
 
 DEFAULT_FILE = "sample_canada_employee_dashboard_data-v2.xlsx"
